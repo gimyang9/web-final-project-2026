@@ -45,3 +45,35 @@ if (form) {
 
 
 
+// 컬렉션 상세 모달
+const collectionModal = document.querySelector("#collection-modal");
+
+if (collectionModal) {
+    const details = document.querySelectorAll(".product-detail");
+    const closeBtn = document.querySelector("#collection-modal .close");
+
+    function showDetail(btnId, detailId) {
+        const btn = document.querySelector(btnId);
+        const detail = document.querySelector(detailId);
+
+        btn.addEventListener("click", function () {
+            detail.classList.add("open");
+            collectionModal.classList.add("open");
+        });
+    }
+
+    showDetail("#classic", "#classic-detail");
+    showDetail("#natural", "#natural-detail");
+    showDetail("#pure", "#pure-detail");
+    showDetail("#soft", "#soft-detail");
+    showDetail("#modern", "#modern-detail");
+    showDetail("#cream", "#cream-detail");
+
+    closeBtn.addEventListener("click", function () {
+        collectionModal.classList.remove("open");
+
+        details.forEach(function (detail) {
+            detail.classList.remove("open");
+        });
+    });
+}
