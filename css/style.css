@@ -357,6 +357,115 @@ section h2 {
 
 
 
+/* 문의 페이지 */
+.contact-page {
+    padding: 56px 5%;
+    text-align: center;
+}
+
+.contact-page h1 {
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 560px;
+    margin: 32px auto 0;
+    text-align: left;
+}
+
+.field {
+    margin-bottom: 24px;
+}
+
+.field label {
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 14px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    font-size: 15px;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--accent);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--title);
+    color: var(--bg);
+    border: 0;
+}
+
+.submit-btn:hover {
+    background: var(--accent);
+}
+
+
+
+
+
+/* 모달 */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-box {
+    width: 90%;
+    max-width: 480px;
+    padding: 32px;
+    background: var(--bg);
+    text-align: center;
+}
+
+.modal-box h2 {
+    margin-bottom: 16px;
+}
+
+.modal-box p {
+    line-height: 1.8;
+}
+
+.modal-box .close {
+    margin-top: 24px;
+    padding: 12px 32px;
+    background: var(--title);
+    color: var(--bg);
+    border: 0;
+}
+
+.modal-box .close:hover {
+    background: var(--accent);
+}
+
+
+
+
+
 .footer {
     padding: 32px 5%;
     background: var(--sub-bg);
@@ -452,4 +561,15 @@ section h2 {
     }
 
 
+    .contact-page {
+        padding: 40px 5%;
+    }
+
+    .contact-page h1 {
+        font-size: 32px;
+    }
+
+    .field {
+        margin-bottom: 20px;
+    }
 }

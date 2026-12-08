@@ -22,3 +22,26 @@ if (document.querySelector(".collection-slider")) {
 
 
 
+// 문의 폼
+const form = document.querySelector("#contact-form");
+
+if (form) {
+    const submitBtn = document.querySelector(".submit-btn");
+    const modal = document.querySelector("#contact-modal");
+    const closeBtn = document.querySelector("#contact-modal .close");
+
+    submitBtn.addEventListener("click", function () {
+        if (form.reportValidity()) {
+            modal.classList.add("open");
+        }
+    });
+
+    closeBtn.addEventListener("click", function () {
+        modal.classList.remove("open");
+    });
+}
+
+
+
+
+
