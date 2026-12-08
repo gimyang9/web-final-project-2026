@@ -1,0 +1,455 @@
+
+:root {
+    --bg: #F8F6F0;
+    --sub-bg: #EAE5DA;
+    --accent: #727C65;
+    --title: #34392F;
+    --text: #252820;
+    --border: #D6D1C6;
+}
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Pretendard", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--text);
+}
+
+h1, h2, h3 {
+    font-family: "Noto Serif KR", 바탕;
+    font-weight: 500;
+    color: var(--title);
+}
+
+a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button, input, textarea, select {
+    font-family: "Pretendard", sans-serif;
+    font-size: 16px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 20px 5%;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-width: 0 0 1px 0;
+}
+
+
+
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--title);
+}
+
+.logo-kr {
+    font-family: "Song Myung", 바탕;
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: 3px;
+}
+
+.logo-en {
+    font-family: "Cormorant Garamond", 바탕;
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+
+
+
+.gnb ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.gnb a {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.gnb a:hover {
+    color: var(--accent);
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-btn, .menu-btn {
+    padding: 8px 12px;
+    background: var(--bg);
+    color: var(--title);
+    border: 1px solid var(--border);
+}
+
+.theme-btn {
+    font-size: 13px;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 20px;
+}
+
+.theme-btn:hover, .menu-btn:hover {
+    background: var(--sub-bg);
+}
+
+
+
+
+main {
+    min-height: 60vh;
+}
+
+section {
+    padding: 60px 5%;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+
+
+
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    align-items: center;
+    gap: 48px;
+    padding: 40px 5%;
+}
+
+.hero-name {
+    font-family: "Cormorant Garamond", 바탕;
+    font-size: 20px;
+    letter-spacing: 6px;
+    color: var(--accent);
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.hero-text p {
+    line-height: 1.8;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 14px 28px;
+    background: var(--title);
+    color: var(--bg);
+    font-size: 14px;
+}
+
+.hero-btn:hover {
+    background: var(--accent);
+}
+
+.hero-img img {
+    width: 100%;
+}
+
+
+
+
+
+.collection {
+    background: var(--sub-bg);
+    text-align: center;
+}
+
+.collection-slider {
+    margin-top: 28px;
+}
+
+.product {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: var(--sub-bg);
+    color: var(--text);
+    text-align: left;
+}
+
+.product img {
+    width: 100%;
+}
+
+.product-name {
+    display: block;
+    font-family: "Cormorant Garamond", 바탕;
+    font-size: 28px;
+    color: var(--title);
+    margin-top: 16px;
+}
+
+.product-kr {
+    display: block;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.collection-slider .swiper-button-prev,
+.collection-slider .swiper-button-next {
+    color: var(--title);
+}
+
+
+
+
+
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+    padding: 64px 10%;
+}
+
+.about-img img {
+    width: 100%;
+}
+
+.about-label {
+    font-family: "Cormorant Garamond", 바탕;
+    font-size: 16px;
+    letter-spacing: 4px;
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+
+.about h2 {
+    font-family: "Cormorant Garamond", 바탕;
+    font-size: 44px;
+    margin-bottom: 24px;
+}
+
+.about h3 {
+    font-size: 24px;
+    margin-bottom: 24px;
+}
+
+.about-text p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+
+
+
+.on-the-table {
+    background: var(--sub-bg);
+    text-align: center;
+    padding: 48px 15%;
+}
+
+.table-gallery {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+    gap: 20px;
+    max-width: 900px;
+    margin: 24px auto 0;
+}
+
+.table-main img {
+    width: 100%;
+}
+
+.table-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.table-side img {
+    width: 100%;
+}
+
+.table-text {
+    margin-top: 24px;
+    line-height: 1.8;
+}
+
+
+
+
+
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 48px 5%;
+}
+
+.contact h3 {
+    font-size: 22px;
+    margin-top: 16px;
+}
+
+.contact p {
+    margin-top: 12px;
+    line-height: 1.8;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: var(--title);
+    color: var(--bg);
+    padding: 14px 32px;
+    margin-top: 24px;
+}
+
+.contact-btn:hover {
+    background: var(--accent);
+    color: var(--bg);
+}
+
+
+
+
+
+
+.footer {
+    padding: 32px 5%;
+    background: var(--sub-bg);
+    border: 1px solid var(--border);
+    border-width: 1px 0 0 0;
+}
+
+.footer a {
+    font-family: "Noto Serif KR", 바탕;
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--title);
+}
+
+.footer p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+
+
+
+@media (max-width: 1439px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+    .about {
+        gap: 40px;
+        padding: 56px 8%;
+    }
+
+    .about h2 {
+        font-size: 36px;
+    }
+    .on-the-table {
+        padding: 80px 8%;
+    }
+}
+
+@media (max-width: 767px) {
+    section {
+        padding: 40px 5%;
+    }
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 32px 5%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 40px 5%;
+    }
+
+    .about h2 {
+        font-size: 30px;
+    }
+
+    .about h3 {
+        font-size: 22px;
+    }
+
+    .on-the-table {
+        padding: 40px 5%;
+    }
+
+    .table-gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .table-side {
+        gap: 16px;
+    }
+
+
+    .contact {
+        padding: 40px 5%;
+    }
+
+    .contact h3 {
+        font-size: 18px;
+    }
+
+
+}
