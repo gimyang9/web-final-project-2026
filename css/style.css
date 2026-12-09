@@ -355,9 +355,6 @@ section h2 {
 
 
 
-
-
-/* 문의 페이지 */
 .contact-page {
     padding: 56px 5%;
     text-align: center;
@@ -417,9 +414,6 @@ section h2 {
 
 
 
-
-
-/* 모달 */
 .modal {
     position: fixed;
     inset: 0;
@@ -465,8 +459,6 @@ section h2 {
 
 
 
-
-/* 컬렉션 상세 모달 */
 .product-detail {
     display: none;
 }

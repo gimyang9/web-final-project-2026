@@ -22,7 +22,6 @@ if (document.querySelector(".collection-slider")) {
 
 
 
-// 문의 폼
 const form = document.querySelector("#contact-form");
 
 if (form) {
@@ -44,8 +43,6 @@ if (form) {
 
 
 
-
-// 컬렉션 상세 모달
 const collectionModal = document.querySelector("#collection-modal");
 
 if (collectionModal) {
