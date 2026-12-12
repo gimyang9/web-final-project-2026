@@ -18,7 +18,7 @@ body.dark-mode {
     --accent: #ABB69B;
     --title: #F0EDE4;
     --text: #DCD9D0;
-    --border: #464D40;
+    --border: #777E70;
 }
 
 
@@ -186,9 +186,6 @@ section h2 {
     margin-bottom: 24px;
 }
 
-.hero-text p {
-    line-height: 1.8;
-}
 
 .hero-btn {
     display: inline-block;
@@ -283,10 +280,6 @@ section h2 {
     margin-bottom: 24px;
 }
 
-.about h3 {
-    font-size: 24px;
-    margin-bottom: 24px;
-}
 
 .about-text p {
     line-height: 1.8;
@@ -324,11 +317,6 @@ section h2 {
 
 .table-side img {
     width: 100%;
-}
-
-.table-text {
-    margin-top: 24px;
-    line-height: 1.8;
 }
 
 
@@ -598,9 +586,6 @@ section h2 {
         font-size: 30px;
     }
 
-    .about h3 {
-        font-size: 22px;
-    }
 
     .on-the-table {
         padding: 40px 5%;
