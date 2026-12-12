@@ -16,7 +16,7 @@
 | 영역 | 구성 |
 |---|---|
 | Header | 브랜드 로고, GNB, 다크모드 토글, 모바일 햄버거 메뉴 |
-| Footer | 브랜드명, 슬로건, 저작권 및 가상 브랜드 안내 |
+| Footer | 브랜드명, 저작권 |
 
 두 페이지에 동일한 헤더와 푸터를 적용하며, 반응형 레이아웃과 페이지 간 이동을 지원한다.
 
@@ -34,7 +34,7 @@
 
 | 영역 | 구성 |
 |---|---|
-| Contact Intro | 문의 페이지 제목 및 안내 문구 |
+| Contact Intro | 문의 페이지 제목 |
 | Contact Form | 이름, 이메일, 문의 유형, 문의 내용 |
 | Submit Button | 문의하기 버튼 및 입력값 검증 |
 | Success Modal | 입력값 검증 통과 시 작성 완료 안내 |
@@ -69,4 +69,146 @@ Collection 섹션에서 제품 이미지를 슬라이더 형태로 소개하기 
 
 ## 1. JavaScript: 다크모드 토글 흐름
 
+`index.html`과 `contact.html`의 헤더에 다크모드 버튼을 만들었다.
+
+```html
+<button type="button" class="theme-btn">다크모드</button>
+```
+
+`js/script.js`에서 `querySelector()`로 버튼과 body를 선택하고, `addEventListener()`로 버튼에 click 이벤트를 연결했다.
+
+```javascript
+const themeBtn = document.querySelector(".theme-btn");
+const body = document.querySelector("body");
+
+themeBtn.addEventListener("click", function () {
+    body.classList.toggle("dark-mode");
+
+    if (body.classList.contains("dark-mode")) {
+        themeBtn.textContent = "라이트모드";
+    } else {
+        themeBtn.textContent = "다크모드";
+    }
+});
+```
+
+버튼을 누르면 익명 함수가 실행된다. `classList.toggle()`은 body에 `dark-mode` 클래스가 없으면 추가하고, 있으면 제거한다.
+
+`classList.contains()`로 클래스가 있는지 확인한 뒤, 다크모드일 때는 버튼에 '라이트모드', 라이트모드일 때는 '다크모드'가 표시되도록 했다.
+
+`css/style.css`에는 라이트모드와 다크모드에서 사용할 색상을 각각 변수로 지정했다.
+
+```css
+:root {
+    --bg: #F8F6F0;
+    --sub-bg: #EAE5DA;
+    --accent: #727C65;
+    --title: #34392F;
+    --text: #252820;
+    --border: #D6D1C6;
+}
+
+body.dark-mode {
+    --bg: #22251F;
+    --sub-bg: #2E332A;
+    --accent: #ABB69B;
+    --title: #F0EDE4;
+    --text: #DCD9D0;
+    --border: #777E70;
+}
+```
+
+각 요소의 색상은 `var()`로 변수 값을 가져와 사용했다.
+
+```css
+background: var(--bg);
+color: var(--text);
+```
+
+예를 들어 body에 `dark-mode` 클래스가 추가되면 배경색은 `#F8F6F0`에서 `#22251F`로, 글자색은 `#252820`에서 `#DCD9D0`으로 바뀐다. 클래스를 제거하면 다시 기존 색상으로 돌아간다.
+
+CSS 변수를 사용했기 때문에 버튼을 누를 때마다 각 요소의 색상을 따로 바꿀 필요 없이 body의 클래스만 바꾸면 된다.
+
+
 ## 2. HTML + CSS: 반응형 영역 설명
+
+메인 페이지의 Hero 영역은 화면 크기에 따라 텍스트와 이미지의 배치가 달라지도록 만들었다.
+
+`index.html`에서 section 태그로 Hero 영역을 만들고, 그 안에 두 개의 div를 배치했다. `hero-text`에는 브랜드명과 슬로건을, `hero-img`에는 대표 이미지를 넣었다.
+
+```html
+<section class="hero" id="hero">
+    <div class="hero-text">
+        <p class="hero-name">SODAM</p>
+        <h1>소박한 아름다움을 담다.</h1>
+    </div>
+
+    <div class="hero-img">
+        <img src="images/hero.jpg" alt="자연광 아래 놓인 아이보리 식기">
+    </div>
+</section>
+```
+
+`css/style.css`에서 Grid를 사용해 텍스트와 이미지를 좌우로 배치했다.
+
+```css
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    align-items: center;
+    gap: 48px;
+    padding: 40px 5%;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.hero-img img {
+    width: 100%;
+}
+```
+
+`grid-template-columns`를 `1fr 1.4fr`로 지정하여 텍스트보다 이미지가 더 넓은 영역을 차지하도록 했다. `align-items: center`로 두 영역을 세로 중앙에 정렬하고, `gap`으로 두 영역 사이에 48px의 간격을 주었다.
+
+화면 너비가 1439px 이하일 때는 다음 미디어쿼리가 적용된다.
+
+```css
+@media (max-width: 1439px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+```
+
+텍스트와 이미지의 좌우 배치는 그대로 유지하고, 화면이 좁아지는 만큼 제목의 크기를 48px에서 36px로 줄였다.
+
+화면 너비가 767px 이하일 때는 다음과 같이 변경된다.
+
+```css
+@media (max-width: 767px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 32px 5%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+}
+```
+
+모바일에서는 화면의 가로 너비가 좁기 때문에 `grid-template-columns`를 `1fr`로 변경하여 텍스트는 위에, 이미지는 아래에 배치되도록 했다.
+
+`gap`은 48px에서 32px로 줄이고, `padding`의 상하 여백도 40px에서 32px로 줄였다. 좌우 여백은 기존과 동일하게 5%를 유지했다.
+
+제목의 크기는 30px로 줄였으며, 이미지 위에 놓인 텍스트가 자연스럽게 보이도록 `text-align: center`를 적용했다.
+
+따라서 PC와 태블릿에서는 텍스트와 이미지가 좌우로 배치되고, 모바일에서는 위아래로 배치된다.
