@@ -1,4 +1,4 @@
-if (document.querySelector(".collection-slider")) {
+if (document.querySelector(".collection-slider") !== null) {
     const swiper = new Swiper(".collection-slider", {
         slidesPerView: 1,
         spaceBetween: 24,
@@ -22,7 +22,7 @@ if (document.querySelector(".collection-slider")) {
 
 const form = document.querySelector("#contact-form");
 
-if (form) {
+if (form !== null) {
     const submitBtn = document.querySelector(".submit-btn");
     const modal = document.querySelector("#contact-modal");
     const closeBtn = document.querySelector("#contact-modal .close");
@@ -41,7 +41,7 @@ if (form) {
 
 const collectionModal = document.querySelector("#collection-modal");
 
-if (collectionModal) {
+if (collectionModal !== null) {
     const details = document.querySelectorAll(".product-detail");
     const closeBtn = document.querySelector("#collection-modal .close");
 
