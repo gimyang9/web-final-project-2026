@@ -1,4 +1,3 @@
-
 if (document.querySelector(".collection-slider")) {
     const swiper = new Swiper(".collection-slider", {
         slidesPerView: 1,
@@ -21,7 +20,6 @@ if (document.querySelector(".collection-slider")) {
 }
 
 
-
 const form = document.querySelector("#contact-form");
 
 if (form) {
@@ -39,8 +37,6 @@ if (form) {
         modal.classList.remove("open");
     });
 }
-
-
 
 
 const collectionModal = document.querySelector("#collection-modal");
@@ -76,8 +72,6 @@ if (collectionModal) {
 }
 
 
-
-
 const menuBtn = document.querySelector(".menu-btn");
 const gnb = document.querySelector(".gnb");
 const menuLinks = document.querySelectorAll(".gnb a");
@@ -91,9 +85,6 @@ menuLinks.forEach(function (link) {
         gnb.classList.remove("open");
     });
 });
-
-
-
 
 
 const themeBtn = document.querySelector(".theme-btn");

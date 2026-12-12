@@ -1,4 +1,3 @@
-
 :root {
     --bg: #F8F6F0;
     --sub-bg: #EAE5DA;
@@ -8,10 +7,6 @@
     --border: #D6D1C6;
 }
 
-
-
-
-
 body.dark-mode {
     --bg: #22251F;
     --sub-bg: #2E332A;
@@ -20,9 +15,6 @@ body.dark-mode {
     --text: #DCD9D0;
     --border: #777E70;
 }
-
-
-
 
 
 * {
@@ -64,6 +56,7 @@ button, input, textarea, select {
     font-size: 16px;
 }
 
+
 .header {
     display: flex;
     align-items: center;
@@ -75,9 +68,6 @@ button, input, textarea, select {
     border: 1px solid var(--border);
     border-width: 0 0 1px 0;
 }
-
-
-
 
 .logo {
     display: flex;
@@ -98,9 +88,6 @@ button, input, textarea, select {
     font-size: 14px;
     letter-spacing: 4px;
 }
-
-
-
 
 .gnb ul {
     display: flex;
@@ -145,8 +132,6 @@ button, input, textarea, select {
 }
 
 
-
-
 main {
     min-height: 60vh;
 }
@@ -159,9 +144,6 @@ section h2 {
     font-size: 32px;
     margin-bottom: 16px;
 }
-
-
-
 
 
 .hero {
@@ -186,7 +168,6 @@ section h2 {
     margin-bottom: 24px;
 }
 
-
 .hero-btn {
     display: inline-block;
     margin-top: 32px;
@@ -203,9 +184,6 @@ section h2 {
 .hero-img img {
     width: 100%;
 }
-
-
-
 
 
 .collection {
@@ -250,10 +228,6 @@ section h2 {
 }
 
 
-
-
-
-
 .about {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -280,14 +254,10 @@ section h2 {
     margin-bottom: 24px;
 }
 
-
 .about-text p {
     line-height: 1.8;
     margin-bottom: 20px;
 }
-
-
-
 
 
 .on-the-table {
@@ -320,11 +290,6 @@ section h2 {
 }
 
 
-
-
-
-
-/* Contact */
 .contact {
     text-align: center;
     padding: 48px 5%;
@@ -352,8 +317,6 @@ section h2 {
     background: var(--accent);
     color: var(--bg);
 }
-
-
 
 
 .contact-page {
@@ -414,7 +377,6 @@ section h2 {
 }
 
 
-
 .modal {
     position: fixed;
     inset: 0;
@@ -458,8 +420,6 @@ section h2 {
 }
 
 
-
-
 .product-detail {
     display: none;
 }
@@ -477,10 +437,6 @@ section h2 {
     font-size: 18px;
     margin-bottom: 12px;
 }
-
-
-
-
 
 
 .footer {
@@ -503,12 +459,11 @@ section h2 {
 }
 
 
-
-
 @media (max-width: 1439px) {
     .hero h1 {
         font-size: 36px;
     }
+
     .about {
         gap: 40px;
         padding: 56px 8%;
@@ -517,14 +472,14 @@ section h2 {
     .about h2 {
         font-size: 36px;
     }
+
     .on-the-table {
         padding: 80px 8%;
     }
 }
 
+
 @media (max-width: 767px) {
-
-
     .header {
         position: relative;
         gap: 16px;
@@ -561,6 +516,8 @@ section h2 {
     section {
         padding: 40px 5%;
     }
+
+
     .hero {
         grid-template-columns: 1fr;
         gap: 32px;
