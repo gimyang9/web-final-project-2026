@@ -91,3 +91,20 @@ menuLinks.forEach(function (link) {
         gnb.classList.remove("open");
     });
 });
+
+
+
+
+
+const themeBtn = document.querySelector(".theme-btn");
+const body = document.querySelector("body");
+
+themeBtn.addEventListener("click", function () {
+    body.classList.toggle("dark-mode");
+
+    if (body.classList.contains("dark-mode")) {
+        themeBtn.textContent = "라이트모드";
+    } else {
+        themeBtn.textContent = "다크모드";
+    }
+});

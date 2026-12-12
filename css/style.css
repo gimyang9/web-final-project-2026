@@ -12,6 +12,19 @@
 
 
 
+body.dark-mode {
+    --bg: #22251F;
+    --sub-bg: #2E332A;
+    --accent: #ABB69B;
+    --title: #F0EDE4;
+    --text: #DCD9D0;
+    --border: #464D40;
+}
+
+
+
+
+
 * {
     margin: 0;
     padding: 0;
