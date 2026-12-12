@@ -74,3 +74,20 @@ if (collectionModal) {
         });
     });
 }
+
+
+
+
+const menuBtn = document.querySelector(".menu-btn");
+const gnb = document.querySelector(".gnb");
+const menuLinks = document.querySelectorAll(".gnb a");
+
+menuBtn.addEventListener("click", function () {
+    gnb.classList.toggle("open");
+});
+
+menuLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+        gnb.classList.remove("open");
+    });
+});
