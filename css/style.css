@@ -571,3 +571,28 @@ section h2 {
         margin-bottom: 20px;
     }
 }
+
+@media (max-height: 500px) {
+    #collection-modal .modal-box {
+        padding: 16px;
+    }
+
+    .product-detail.open {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-detail img {
+        width: 30vh;
+        margin-bottom: 8px;
+    }
+
+    #collection-modal .modal-box h2 {
+        margin-bottom: 8px;
+    }
+
+    #collection-modal .close {
+        margin-top: 8px;
+    }
+}
